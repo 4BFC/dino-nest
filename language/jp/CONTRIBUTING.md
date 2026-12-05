@@ -223,7 +223,7 @@ README と CONTRIBUTING はルートと `language/` で管理します。共通�
 
 ## 互換性
 
-`@dino-ovum/preset` 0.1.0 は Docusaurus 3.10.1、React 19、Node.js `>=24.22.1 <25` に対応しています。
+`@dino-ovum/preset` 0.2.0 は Docusaurus 3.10.1、React 19、Node.js `>=24.22.1 <25` に対応しています。
 Docusaurus のビルド互換プラグインは preset に含まれているため、このリポジトリでは個別に管理しません。
 `@docusaurus/core` は、そのバージョンに対応する preset のバージョンと一緒に更新します。
 `package.json` の `browserslist` は残してください。ないと、Babel が古いブラウザー向けに変換する際、Mermaid の任意 import が原因でビルドが失敗することがあります。

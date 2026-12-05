@@ -223,7 +223,7 @@ README 상단의 `<picture>` 로고에는 라이트와 다크 SVG를 연결합�
 
 ## 호환성
 
-`@dino-ovum/preset` 0.1.0은 Docusaurus 3.10.1, React 19, Node.js `>=24.22.1 <25`를 지원합니다.
+`@dino-ovum/preset` 0.2.0은 Docusaurus 3.10.1, React 19, Node.js `>=24.22.1 <25`를 지원합니다.
 Docusaurus 빌드 호환 플러그인은 preset에 포함되어 있으므로 이 저장소에서 따로 관리하지 않습니다.
 `@docusaurus/core`는 해당 버전을 지원하는 preset 버전과 함께 올립니다.
 `package.json`의 `browserslist`를 유지합니다. 없으면 Babel이 오래된 브라우저용으로 변환하면서 Mermaid의 선택 import 때문에 빌드가 실패할 수 있습니다.

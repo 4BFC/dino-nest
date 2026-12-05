@@ -48,8 +48,8 @@
 | 화면 | ![React 19.2.8](https://img.shields.io/badge/React-19.2.8-149ECA?style=flat-square&logo=react&logoColor=white) | 사용자와 상호작용하는 화면 표시 |
 | 실행 환경 | ![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24_LTS-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) | 사이트 실행과 빌드에 필요 |
 | 패키지 관리 | ![pnpm 10.5.2](https://img.shields.io/badge/pnpm-10.5.2-F69220?style=flat-square&logo=pnpm&logoColor=white) | 패키지 설치와 명령 실행 |
-| 프리셋 | ![Dino Ovum Preset 0.1.0](https://img.shields.io/badge/Dino_Ovum_Preset-0.1.0-2e8555?style=flat-square) | `@dino-ovum/preset`: 문서·검색·PWA와 공통 플러그인 구성 |
-| 테마 | ![Dino Ovum Theme 0.1.0](https://img.shields.io/badge/Dino_Ovum_Theme-0.1.0-2e8555?style=flat-square) | `@dino-ovum/theme`, preset과 함께 설치: 공통 UI·컴포넌트·스타일·폰트·UI 번역 |
+| 프리셋 | ![Dino Ovum Preset 0.2.0](https://img.shields.io/badge/Dino_Ovum_Preset-0.2.0-2e8555?style=flat-square) | `@dino-ovum/preset`: 문서·검색·PWA와 공통 플러그인 구성 |
+| 테마 | ![Dino Ovum Theme 0.2.0](https://img.shields.io/badge/Dino_Ovum_Theme-0.2.0-2e8555?style=flat-square) | `@dino-ovum/theme`, preset과 함께 설치: 공통 UI·컴포넌트·스타일·폰트·UI 번역 |
 
 ## 설치
 
