@@ -136,8 +136,9 @@ React 페이지는 `src/pages`에 파일을 추가합니다. 예를 들어 `src/
 
 영어 원문은 `documents/`에 작성합니다. Docusaurus 언어 코드는 `en`, `ko`, `ja`입니다.
 한국어와 일본어 번역문은 `documents/_translations/<locale>/docusaurus-plugin-content-docs/current/`에 두고 영어 원문과 파일명, slug, 명시적인 제목 ID를 맞춥니다.
-`_translations`는 영어 문서 트리에서 제외됩니다. 각 언어 폴더의 `docusaurus-theme-classic/navbar.json`에는 상단 메뉴 번역을 둡니다.
-한국어와 일본어 UI 메시지는 `@dino-ovum/theme`이 제공합니다. 바꾸고 싶은 메시지는 해당 언어의 `code.json`에 같은 키로 추가하면 우선 적용됩니다.
+`_translations`는 영어 문서 트리에서 제외됩니다.
+기본 상단 메뉴를 포함한 한국어와 일본어 UI 메시지는 `@dino-ovum/theme`이 제공합니다. 바꾸고 싶은 메시지는 해당 언어의 `code.json`에 같은 키로 추가하면 우선 적용됩니다.
+`label`이 있는 상단 메뉴 항목을 직접 추가했다면, 그 번역은 해당 언어의 `docusaurus-theme-classic/navbar.json`에 `item.label.<label>` 키로 둡니다.
 언어 선택은 Docusaurus의 언어별 URL을 사용하며 현재 문서, 쿼리와 해시를 유지합니다.
 저장소 안내서의 `language/eng`, `language/ko`, `language/jp`와 사이트 언어를 구분합니다.
 상단과 홈 로고는 `docusaurus.config.js`의 로고 경로를 공유하고, 홈 버전은 `package.json`에서 읽습니다.

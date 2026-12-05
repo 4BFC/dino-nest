@@ -136,8 +136,9 @@ React ページは `src/pages` にファイルを追加します。例えば `sr
 
 英語の原文は `documents/` に置きます。Docusaurus のロケールは `en`、`ko`、`ja` です。
 韓国語と日本語の文書は `documents/_translations/<locale>/docusaurus-plugin-content-docs/current/` に置き、英語の原文とファイル名、slug、明示的な見出し ID をそろえます。
-`_translations` は英語の文書ツリーから除外されます。各言語フォルダの `docusaurus-theme-classic/navbar.json` にナビゲーションの翻訳を記載します。
-韓国語と日本語の UI メッセージは `@dino-ovum/theme` が提供します。変更したいメッセージは、その言語の `code.json` に同じキーで追加すると優先されます。
+`_translations` は英語の文書ツリーから除外されます。
+既定のナビゲーションを含む韓国語と日本語の UI メッセージは `@dino-ovum/theme` が提供します。変更したいメッセージは、その言語の `code.json` に同じキーで追加すると優先されます。
+`label` のあるナビゲーション項目を自分で追加した場合は、その翻訳をその言語の `docusaurus-theme-classic/navbar.json` に `item.label.<label>` キーで記載します。
 言語選択は Docusaurus のロケール URL を使い、現在の文書、クエリ、フラグメントを保持します。
 リポジトリのガイド用フォルダ `language/eng`、`language/ko`、`language/jp` とサイトのロケールを区別してください。
 上部とホームのロゴは `docusaurus.config.js` のロゴパスを共有し、ホームのバージョンは `package.json` から読み取ります。
