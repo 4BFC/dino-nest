@@ -68,7 +68,7 @@ docusaurus.config.js
 ```
 
 `createDinoConfig` の第 1 引数は Docusaurus のサイト設定です。オブジェクトは共通の既定値と統合され、
-`navbar.items` などの配列は既定値を置き換えます。第 2 引数で `documents`、`customCss`、`search`、`pwa`、`updates` を選択します。
+`navbar.items` などの配列は既定値を置き換えます。第 2 引数で `documents`、`customCss`、`search`、`pwa`、`updates`、`comments` を選択します。
 各オプションは [Dino Ovum 設定ガイド](https://github.com/4BFC/dino-ovum/blob/main/docs/configuration.md)（韓国語）をご覧ください。
 
 ### `src` フォルダー
@@ -162,7 +162,14 @@ pnpm serve --host 127.0.0.1 --port 4173 --no-open
 
 Recent Updates を有効にするには、`docusaurus.config.js` で `createDinoConfig` の第 2 引数に `updates: true` を指定します。
 `/updates` ページと上部のショートカットが、共通のレイアウト、フィルター、日付別一覧とともに追加されます。
-`navbar.items` を自分で指定した場合は、`{type: 'custom-recentUpdates', position: 'right'}` も含めてください。
+
+一時コメントを有効にするには、同じ引数に `comments: true` を指定します。文書本文のテキストを選択してコメントを残し、
+上部のコメントボタンで現在の文書のコメント一覧を右側のドロワーに表示します。
+コメントは再読み込みや別の文書への移動で消え、どこにも保存・送信されません。
+
+`navbar.items` を自分で指定すると、既定のナビゲーションを置き換えます。Recent Updates には `{type: 'custom-recentUpdates', position: 'right'}`、
+コメントには `{type: 'custom-comments', position: 'right'}` を含め、幅 600px 以下の画面で最近の更新、言語、カラーモードをまとめて表示する
+`{type: 'custom-moreMenu', position: 'right'}` も含めてください。
 
 Agentation は、開発中に AI エージェントと一緒に画面を確認できるようテンプレートに含まれています。
 `src/theme/Root.jsx` から開発サーバーでのみ読み込まれ、Dino Ovum パッケージには含まれません。ローカルサーバーを接続するには、次を実行します。
