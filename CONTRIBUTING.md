@@ -143,16 +143,15 @@ documents/
 ├── standard/
 └── _translations/
     ├── ko/
-    │   ├── docusaurus-theme-classic/navbar.json
     │   └── docusaurus-plugin-content-docs/current/
     └── ja/
-        ├── docusaurus-theme-classic/navbar.json
         └── docusaurus-plugin-content-docs/current/
 ```
 
 Keep translated file names, slugs, and explicit heading IDs aligned with the English originals. `_translations` is excluded from the English document tree.
-Store navbar labels in `docusaurus-theme-classic/navbar.json`. Korean and Japanese UI messages come from `@dino-ovum/theme`;
+Korean and Japanese UI messages, including the default navbar, come from `@dino-ovum/theme`;
 to change one, add the same key to `code.json` in that locale, which takes precedence.
+To translate a navbar item you add with a `label`, add `item.label.<label>` to `docusaurus-theme-classic/navbar.json` in that locale.
 The language selector uses Docusaurus locale URLs, preserving the current document, query, and fragment.
 Repository guide folders `language/eng`, `language/ko`, and `language/jp` are separate from site locales.
 The navbar and home heading share the logo paths in `docusaurus.config.js`; the home version comes from `package.json`.
