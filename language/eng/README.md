@@ -48,8 +48,8 @@ Versions come from [package.json](../../package.json) and [pnpm-lock.yaml](../..
 | Interface | ![React 19.2.8](https://img.shields.io/badge/React-19.2.8-149ECA?style=flat-square&logo=react&logoColor=white) | Displays interactive pages |
 | Runtime | ![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24_LTS-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) | Required to run and build the site |
 | Package manager | ![pnpm 10.5.2](https://img.shields.io/badge/pnpm-10.5.2-F69220?style=flat-square&logo=pnpm&logoColor=white) | Installs dependencies and runs commands |
-| Preset | ![Dino Ovum Preset 0.1.0](https://img.shields.io/badge/Dino_Ovum_Preset-0.1.0-2e8555?style=flat-square) | `@dino-ovum/preset`: document, search, PWA, and shared plugin configuration |
-| Theme | ![Dino Ovum Theme 0.1.0](https://img.shields.io/badge/Dino_Ovum_Theme-0.1.0-2e8555?style=flat-square) | `@dino-ovum/theme`, installed with the preset: shared UI, components, styles, fonts, and UI translations |
+| Preset | ![Dino Ovum Preset 0.2.0](https://img.shields.io/badge/Dino_Ovum_Preset-0.2.0-2e8555?style=flat-square) | `@dino-ovum/preset`: document, search, PWA, and shared plugin configuration |
+| Theme | ![Dino Ovum Theme 0.2.0](https://img.shields.io/badge/Dino_Ovum_Theme-0.2.0-2e8555?style=flat-square) | `@dino-ovum/theme`, installed with the preset: shared UI, components, styles, fonts, and UI translations |
 
 ## Install
 

@@ -235,7 +235,7 @@ Keep README and CONTRIBUTING at the root and in `language/`. Shared writing stan
 
 ## Compatibility
 
-`@dino-ovum/preset` 0.1.0 supports Docusaurus 3.10.1, React 19, and Node.js `>=24.22.1 <25`.
+`@dino-ovum/preset` 0.2.0 supports Docusaurus 3.10.1, React 19, and Node.js `>=24.22.1 <25`.
 The preset includes the Docusaurus build compatibility plugins, so this repository does not keep its own.
 Upgrade `@docusaurus/core` only together with a preset version that supports it.
 Keep `browserslist` in `package.json`; without it, the build can fail when Babel transforms Mermaid's optional imports for older browsers.
