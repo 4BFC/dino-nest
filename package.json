@@ -26,7 +26,7 @@
     "agentation:doctor": "agentation-mcp doctor"
   },
   "dependencies": {
-    "@dino-ovum/preset": "0.1.0",
+    "@dino-ovum/preset": "0.2.0",
     "@docusaurus/core": "3.10.1",
     "@mdx-js/react": "^3.0.0",
     "react": "^19.0.0",
