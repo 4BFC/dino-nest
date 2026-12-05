@@ -68,7 +68,7 @@ docusaurus.config.js
 ```
 
 The first argument of `createDinoConfig` is the Docusaurus site configuration. Objects merge with the shared defaults;
-arrays such as `navbar.items` replace them. The second argument selects `documents`, `customCss`, `search`, `pwa`, and `updates`.
+arrays such as `navbar.items` replace them. The second argument selects `documents`, `customCss`, `search`, `pwa`, `updates`, and `comments`.
 See the [Dino Ovum configuration guide](https://github.com/4BFC/dino-ovum/blob/main/docs/configuration.md) (Korean) for each option.
 
 ### The `src` folder
@@ -175,7 +175,14 @@ Open `/`, `/ko/`, and `/ja/` on the preview server. Use the same route suffix fo
 
 To enable Recent Updates, set `updates: true` in the second argument of `createDinoConfig` in `docusaurus.config.js`.
 It adds the `/updates` page and its navbar shortcut with the shared layout, filters, and date lists.
-If you set `navbar.items` yourself, include `{type: 'custom-recentUpdates', position: 'right'}`.
+
+To enable temporary comments, set `comments: true` in the same argument. Readers select text in a document to leave a comment,
+and the navbar comment button lists the page's comments in a drawer on the right.
+Comments disappear on reload or when leaving the page; nothing is stored or sent.
+
+Setting `navbar.items` yourself replaces the default navbar. Include `{type: 'custom-recentUpdates', position: 'right'}` for Recent Updates,
+`{type: 'custom-comments', position: 'right'}` for comments, and `{type: 'custom-moreMenu', position: 'right'}`,
+which holds recent updates, languages, and the color mode on screens 600px wide or narrower.
 
 Agentation is included so you can review the site with an AI agent while developing.
 It loads only in the development server through `src/theme/Root.jsx`; Dino Ovum packages do not include it. To connect its local server:

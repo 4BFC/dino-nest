@@ -68,7 +68,7 @@ docusaurus.config.js
 ```
 
 `createDinoConfig`의 첫 인자는 Docusaurus 사이트 설정입니다. 객체는 공통 기본값과 합쳐지고,
-`navbar.items` 같은 배열은 기본값을 교체합니다. 두 번째 인자로 `documents`, `customCss`, `search`, `pwa`, `updates`를 선택합니다.
+`navbar.items` 같은 배열은 기본값을 교체합니다. 두 번째 인자로 `documents`, `customCss`, `search`, `pwa`, `updates`, `comments`를 선택합니다.
 옵션별 설명은 [Dino Ovum 설정 안내](https://github.com/4BFC/dino-ovum/blob/main/docs/configuration.md)를 참고하세요.
 
 ### `src` 폴더
@@ -162,7 +162,14 @@ pnpm serve --host 127.0.0.1 --port 4173 --no-open
 
 Recent Updates를 사용하려면 `docusaurus.config.js`에서 `createDinoConfig`의 두 번째 인자에 `updates: true`를 지정합니다.
 `/updates` 페이지와 상단 바로가기가 공통 레이아웃, 필터와 날짜별 목록으로 추가됩니다.
-`navbar.items`를 직접 지정했다면 `{type: 'custom-recentUpdates', position: 'right'}`도 포함합니다.
+
+임시 코멘트를 사용하려면 같은 인자에 `comments: true`를 지정합니다. 문서 본문의 글을 선택해 코멘트를 남기고,
+상단의 코멘트 버튼으로 현재 문서의 코멘트 목록을 오른쪽 서랍에서 봅니다.
+코멘트는 새로고침하거나 다른 문서로 이동하면 사라지며, 어디에도 저장하거나 보내지 않습니다.
+
+`navbar.items`를 직접 지정하면 기본 상단 메뉴를 교체합니다. Recent Updates에는 `{type: 'custom-recentUpdates', position: 'right'}`,
+코멘트에는 `{type: 'custom-comments', position: 'right'}`를 포함하고, 600px 이하 화면에서 최근 업데이트, 언어, 색상 모드를 모아 보여 주는
+`{type: 'custom-moreMenu', position: 'right'}`도 포함합니다.
 
 Agentation은 개발 중에 AI 에이전트와 함께 화면을 검토할 수 있도록 템플릿에 포함되어 있습니다.
 `src/theme/Root.jsx`에서 개발 서버에만 로드하며, Dino Ovum 패키지에는 포함되지 않습니다. 로컬 서버를 연결하려면 실행합니다.
