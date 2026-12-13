@@ -167,7 +167,9 @@ Recent Updates を有効にするには、`docusaurus.config.js` で `createDino
 上部のコメントボタンで現在の文書のコメント一覧を右側のドロワーに表示します。
 既定ではコメントは再読み込みや別の文書への移動で消え、どこにも保存・送信されません。
 保存するには `src/theme/DinoOvum/useCommentStore.js` で `@theme/DinoOvum/useCommentStore` をラップし、独自の API を呼ぶ
-`{load, save, remove?}` を返します。保存先の形式は Dino Ovum の設定ガイドを参照してください。
+`{load, save, update?, remove?}` を返します。保存先の形式は Dino Ovum の設定ガイドを参照してください。
+コメントのポップオーバーとドロワーの各項目には編集・削除ボタンがあり、`update` や `remove` がない場合はボタンが表示されたまま無効になります。
+保存先へのリクエストが失敗すると、画面下部にトーストが短く表示されて消えます。
 
 `navbar.items` を自分で指定すると、既定のナビゲーションを置き換えます。Recent Updates には `{type: 'custom-recentUpdates', position: 'right'}`、
 コメントには `{type: 'custom-comments', position: 'right'}` を含め、幅 600px 以下の画面で最近の更新、言語、カラーモードをまとめて表示する
@@ -225,7 +227,7 @@ README と CONTRIBUTING はルートと `language/` で管理します。共通�
 
 ## 互換性
 
-`@dino-ovum/preset` 0.3.0 は Docusaurus 3.10.1、React 19、Node.js `>=24.22.1 <25` に対応しています。
+`@dino-ovum/preset` 0.3.2 は Docusaurus 3.10.1、React 19、Node.js `>=24.22.1 <25` に対応しています。
 Docusaurus のビルド互換プラグインは preset に含まれているため、このリポジトリでは個別に管理しません。
 `@docusaurus/core` は、そのバージョンに対応する preset のバージョンと一緒に更新します。
 `package.json` の `browserslist` は残してください。ないと、Babel が古いブラウザー向けに変換する際、Mermaid の任意 import が原因でビルドが失敗することがあります。
