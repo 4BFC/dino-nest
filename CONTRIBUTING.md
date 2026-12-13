@@ -176,9 +176,11 @@ Open `/`, `/ko/`, and `/ja/` on the preview server. Use the same route suffix fo
 To enable Recent Updates, set `updates: true` in the second argument of `createDinoConfig` in `docusaurus.config.js`.
 It adds the `/updates` page and its navbar shortcut with the shared layout, filters, and date lists.
 
-To enable temporary comments, set `comments: true` in the same argument. Readers select text in a document to leave a comment,
+To enable comments, set `comments: true` in the same argument. Readers select text in a document to leave a comment,
 and the navbar comment button lists the page's comments in a drawer on the right.
-Comments disappear on reload or when leaving the page; nothing is stored or sent.
+By default comments disappear on reload or when leaving the page; nothing is stored or sent.
+To keep them, wrap `@theme/DinoOvum/useCommentStore` in `src/theme/DinoOvum/useCommentStore.js` and return `{load, save, remove?}`
+that calls your own API. See the Dino Ovum configuration guide for the store contract.
 
 Setting `navbar.items` yourself replaces the default navbar. Include `{type: 'custom-recentUpdates', position: 'right'}` for Recent Updates,
 `{type: 'custom-comments', position: 'right'}` for comments, and `{type: 'custom-moreMenu', position: 'right'}`,
@@ -235,7 +237,7 @@ Keep README and CONTRIBUTING at the root and in `language/`. Shared writing stan
 
 ## Compatibility
 
-`@dino-ovum/preset` 0.2.0 supports Docusaurus 3.10.1, React 19, and Node.js `>=24.22.1 <25`.
+`@dino-ovum/preset` 0.3.0 supports Docusaurus 3.10.1, React 19, and Node.js `>=24.22.1 <25`.
 The preset includes the Docusaurus build compatibility plugins, so this repository does not keep its own.
 Upgrade `@docusaurus/core` only together with a preset version that supports it.
 Keep `browserslist` in `package.json`; without it, the build can fail when Babel transforms Mermaid's optional imports for older browsers.

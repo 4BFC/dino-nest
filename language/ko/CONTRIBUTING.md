@@ -163,9 +163,11 @@ pnpm serve --host 127.0.0.1 --port 4173 --no-open
 Recent Updates를 사용하려면 `docusaurus.config.js`에서 `createDinoConfig`의 두 번째 인자에 `updates: true`를 지정합니다.
 `/updates` 페이지와 상단 바로가기가 공통 레이아웃, 필터와 날짜별 목록으로 추가됩니다.
 
-임시 코멘트를 사용하려면 같은 인자에 `comments: true`를 지정합니다. 문서 본문의 글을 선택해 코멘트를 남기고,
+코멘트를 사용하려면 같은 인자에 `comments: true`를 지정합니다. 문서 본문의 글을 선택해 코멘트를 남기고,
 상단의 코멘트 버튼으로 현재 문서의 코멘트 목록을 오른쪽 서랍에서 봅니다.
-코멘트는 새로고침하거나 다른 문서로 이동하면 사라지며, 어디에도 저장하거나 보내지 않습니다.
+기본으로 코멘트는 새로고침하거나 다른 문서로 이동하면 사라지며, 어디에도 저장하거나 보내지 않습니다.
+보관하려면 `src/theme/DinoOvum/useCommentStore.js`에서 `@theme/DinoOvum/useCommentStore`를 감싸고, 자신의 API를 호출하는
+`{load, save, remove?}`를 돌려줍니다. 저장소 형식은 Dino Ovum 설정 안내서를 참고합니다.
 
 `navbar.items`를 직접 지정하면 기본 상단 메뉴를 교체합니다. Recent Updates에는 `{type: 'custom-recentUpdates', position: 'right'}`,
 코멘트에는 `{type: 'custom-comments', position: 'right'}`를 포함하고, 600px 이하 화면에서 최근 업데이트, 언어, 색상 모드를 모아 보여 주는
@@ -223,7 +225,7 @@ README 상단의 `<picture>` 로고에는 라이트와 다크 SVG를 연결합�
 
 ## 호환성
 
-`@dino-ovum/preset` 0.2.0은 Docusaurus 3.10.1, React 19, Node.js `>=24.22.1 <25`를 지원합니다.
+`@dino-ovum/preset` 0.3.0은 Docusaurus 3.10.1, React 19, Node.js `>=24.22.1 <25`를 지원합니다.
 Docusaurus 빌드 호환 플러그인은 preset에 포함되어 있으므로 이 저장소에서 따로 관리하지 않습니다.
 `@docusaurus/core`는 해당 버전을 지원하는 preset 버전과 함께 올립니다.
 `package.json`의 `browserslist`를 유지합니다. 없으면 Babel이 오래된 브라우저용으로 변환하면서 Mermaid의 선택 import 때문에 빌드가 실패할 수 있습니다.
